@@ -1,0 +1,6 @@
+{
+  "name": "App Market",
+  "description": "Discover, download, update, and manage Android apps and games with curated collections, reviews, and updates manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
